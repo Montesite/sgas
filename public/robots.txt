@@ -12,4 +12,4 @@ Disallow: /login/
 Disallow: /dashboard/
 
 # Sitemap
-Sitemap: https://www.sgasgranel.com.br/sitemap.xml
+Sitemap: https://sgasgranel.com.br/sitemap.xml
